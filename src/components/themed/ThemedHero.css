@@ -104,8 +104,13 @@
 
 /* Responsive */
 @media (max-width: 768px) {
+  .themed-hero-badge {
+    font-size: 11px;
+    text-align: center;
+    line-height: 1.5;
+  }
   .themed-hero-content {
-    padding: 120px 0 60px;
+    padding: 190px 0 60px;
   }
 
   .themed-hero-buttons {
