@@ -58,6 +58,7 @@ function MainSite() {
         <Contact />
       </main>
       <ThemedFooter />
+      <a href="https://wa.me/12896007660?text=Hi%20E%26E%2C%20I%27d%20like%20a%20quote%20for%20janitorial%20cleaning%20%2F%20superintendent%20coverage." target="_blank" rel="noreferrer" aria-label="Chat on WhatsApp" style={{position:'fixed',right:'18px',bottom:'18px',zIndex:1001,background:'#25D366',color:'#fff',padding:'14px 20px',borderRadius:'999px',fontWeight:700,boxShadow:'0 8px 24px rgba(0,0,0,.25)',textDecoration:'none'}}>WhatsApp Us</a>
     </div>
   );
 }
