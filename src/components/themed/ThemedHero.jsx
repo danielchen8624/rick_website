@@ -9,16 +9,16 @@ const ThemedHero = () => {
         <div className="themed-hero-overlay" />
       </div>
       <div className="container themed-hero-content">
-        <div className="themed-hero-badge">Serving Durham &amp; the Greater Toronto Area</div>
+        <div className="themed-hero-badge">Condo Janitorial & Superintendent Coverage — Durham & the GTA</div>
         <h1 className="themed-hero-title">
-          Professional Janitorial Services<br />
-          <span className="themed-hero-accent">You Can Count On</span>
+          Condo Janitorial Cleaning<br />
+          <span className="themed-hero-accent">Coverage You Can Count On</span>
         </h1>
         <p className="themed-hero-services">
-          Office Cleaning &bull; Floor Care &bull; Sanitization &bull; Facility Maintenance
+          Condo Common Areas • Superintendent Vacation Coverage • Commercial Cleaning • Facility Maintenance
         </p>
         <p className="themed-hero-subtitle">
-          Spotless spaces, dependable scheduling, and commercial-grade results — trusted by businesses across Durham Region and the GTA.
+          Recurring condo cleaning and superintendent vacation coverage with backup cover included — $2M insured and WSIB covered, trusted by property managers across Durham Region and the GTA.
         </p>
         <div className="themed-hero-buttons">
           <a href="tel:2896007660" className="btn btn-primary btn-lg">
