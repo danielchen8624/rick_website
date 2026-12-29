@@ -141,16 +141,16 @@ const ThemedServices = () => {
   const primaryService = {
     image: janitorialImg,
     beforeImage: janitorialBeforeImg,
-    title: 'Janitorial Cleaning',
-    subtitle: 'Comprehensive Commercial & Office Cleaning',
-    desc: 'Our core service — keep your business running in a spotless, sanitized environment. We deliver reliable, scheduled cleaning programs tailored to your facility\'s needs, using commercial-grade equipment and trained staff.',
+    title: 'Condo Janitorial & Superintendent Coverage',
+    subtitle: 'Recurring Cleaning and Vacation Coverage for Condominiums',
+    desc: 'Our core service — scheduled common-area cleaning for condominium and commercial properties, plus superintendent vacation and sick-day coverage. Backup cover is included, so a sick day never means a dirty building.',
     features: [
-      'Office & Commercial Cleaning',
-      'Floor Care & Buffing',
-      'Sanitization & Disinfection',
-      'Restroom Deep Cleaning',
+      'Condo Common-Area Cleaning',
+      'Superintendent Vacation Coverage',
+      'Sick-Day & Emergency Cover',
+      'Floor Care & Buffing', 'Restroom Deep Cleaning',
       'Scheduled Cleaning Programs',
-      'Post-Construction Cleanup',
+      
     ],
   };
 
@@ -177,7 +177,7 @@ const ThemedServices = () => {
           <span className="section-subtitle">Our Services</span>
           <h2 className="section-title">Our Cleaning &amp; Maintenance Services</h2>
           <p className="section-description">
-            Professional janitorial services are our specialty. We also offer power washing and renovation services to keep your property in top shape.
+            Condo janitorial cleaning and superintendent coverage are our specialty. We also offer power washing and renovation services to keep your property in top shape.
           </p>
         </div>
 
