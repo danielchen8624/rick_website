@@ -1,6 +1,9 @@
+import { useState } from 'react';
 import './Contact.css';
 
 const Contact = () => {
+  const [status, setStatus] = useState('');
+  const handleSubmit = async (e) => { e.preventDefault(); setStatus('Sending...'); const data = Object.fromEntries(new FormData(e.target).entries()); try { const res = await fetch('https://formsubmit.co/ajax/estimates@eetotalcontracting.ca', { method:'POST', headers:{'Content-Type':'application/json','Accept':'application/json'}, body: JSON.stringify({...data, _subject:'Website quote request — E&E Total Contracting'}) }); if(res.ok){ setStatus('Thank you — your request was sent. We will reply shortly.'); e.target.reset(); } else { setStatus('Something went wrong. Please call (289) 600-7660.'); } } catch { setStatus('Something went wrong. Please call (289) 600-7660.'); } };
   return (
     <section id="contact" className="contact">
       <div className="container">
@@ -73,6 +76,19 @@ const Contact = () => {
             />
           </div>
         </div>
+        <form className="quote-form" onSubmit={handleSubmit}>
+          <h3>Request a Quote</h3>
+          <input name="name" placeholder="Your name" required />
+          <input name="company" placeholder="Company / condominium corporation" />
+          <input name="city" placeholder="Building city" required />
+          <select name="service" required defaultValue=""><option value="" disabled>Service needed</option><option>Condo janitorial cleaning</option><option>Superintendent vacation coverage</option><option>Sick-day / emergency cover</option><option>Commercial cleaning</option><option>Other</option></select>
+          <input name="frequency_or_dates" placeholder="Frequency or coverage dates" />
+          <input name="start_timing" placeholder="When would you like to start?" />
+          <input name="contact" placeholder="Phone or email" required />
+          <textarea name="details" placeholder="Anything else we should know?" rows="3"></textarea>
+          <button type="submit" className="btn btn-primary btn-lg">Send Quote Request</button>
+          {status && <p className="quote-form-status">{status}</p>}
+        </form>
       </div>
     </section>
   );
