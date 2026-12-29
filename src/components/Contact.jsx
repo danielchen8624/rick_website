@@ -34,8 +34,8 @@ const Contact = () => {
                 </svg>
               </div>
               <div>
-                <h3>Address</h3>
-                <p>72 Garrard Rd. Whitby, ON L1N 3K5</p>
+                <h3>Service Area</h3>
+                <p>Whitby, ON — serving Durham Region & the GTA</p>
               </div>
             </div>
 
