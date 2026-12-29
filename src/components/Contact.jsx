@@ -3,7 +3,7 @@ import './Contact.css';
 
 const Contact = () => {
   const [status, setStatus] = useState('');
-  const handleSubmit = async (e) => { e.preventDefault(); setStatus('Sending...'); const data = Object.fromEntries(new FormData(e.target).entries()); try { const res = await fetch('https://formsubmit.co/ajax/estimates@eetotalcontracting.ca', { method:'POST', headers:{'Content-Type':'application/json','Accept':'application/json'}, body: JSON.stringify({...data, _subject:'Website quote request — E&E Total Contracting'}) }); if(res.ok){ setStatus('Thank you — your request was sent. We will reply shortly.'); e.target.reset(); } else { setStatus('Something went wrong. Please call (289) 600-7660.'); } } catch { setStatus('Something went wrong. Please call (289) 600-7660.'); } };
+  const handleSubmit = (e) => { e.preventDefault(); const d = Object.fromEntries(new FormData(e.target).entries()); const body = encodeURIComponent(`Name: ${d.name}\nCompany: ${d.company || ''}\nBuilding city: ${d.city}\nService: ${d.service}\nFrequency/coverage dates: ${d.frequency_or_dates || ''}\nStart timing: ${d.start_timing || ''}\nContact: ${d.contact}\nDetails: ${d.details || ''}`); window.location.href = `mailto:estimates@eetotalcontracting.ca?subject=${encodeURIComponent('Website quote request — E&E Total Contracting')}&body=${body}`; setStatus('Your email app should open with the request ready to send. Or WhatsApp us at (289) 600-7660.'); };
   return (
     <section id="contact" className="contact">
       <div className="container">
