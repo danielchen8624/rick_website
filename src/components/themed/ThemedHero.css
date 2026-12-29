@@ -53,6 +53,8 @@
   text-transform: uppercase;
   margin-bottom: 24px;
   backdrop-filter: blur(8px);
+  max-width: 100%;
+  box-sizing: border-box;
 }
 
 .themed-hero-title {
