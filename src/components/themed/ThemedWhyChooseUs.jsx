@@ -9,8 +9,8 @@ const ThemedWhyChooseUs = () => {
           <polyline points="12 6 12 12 16 14"/>
         </svg>
       ),
-      title: 'Scheduled Cleaning Programs',
-      desc: 'We build custom cleaning plans around your business schedule — daily, weekly, or monthly. Your space stays spotless without disrupting your operations.',
+      title: 'Backup Cover Included',
+      desc: 'Every contract includes named backup cover. If your cleaner is sick or on vacation, we send cover — your building never misses a clean.',
     },
     {
       icon: (
@@ -21,8 +21,8 @@ const ThemedWhyChooseUs = () => {
           <path d="M16 3.13a4 4 0 0 1 0 7.75"/>
         </svg>
       ),
-      title: 'Trained & Vetted Staff',
-      desc: 'Every team member is background-checked, trained on commercial-grade equipment, and committed to delivering consistent, high-quality results.',
+      title: 'Insured & WSIB Covered',
+      desc: '$2,000,000 commercial general liability insurance and active WSIB coverage, with clearance certificates available for your board or management company.',
     },
     {
       icon: (
@@ -31,8 +31,8 @@ const ThemedWhyChooseUs = () => {
           <path d="m9 12 2 2 4-4"/>
         </svg>
       ),
-      title: 'Commercial-Grade Results',
-      desc: 'We use professional-grade products and equipment — from floor buffing to sanitization systems — to deliver results that meet health and safety standards.',
+      title: 'Owner-Led, Manager-Friendly',
+      desc: 'You deal directly with the owner. Clear reporting, fast response, and one end-of-day update — peace of mind without being flooded with detail.',
     },
   ];
 
@@ -43,7 +43,7 @@ const ThemedWhyChooseUs = () => {
           <span className="section-subtitle">Why Choose Us</span>
           <h2 className="section-title">Why Trust Us With Your Facility</h2>
           <p className="section-description">
-            At E&E Total Contracting Ltd., we specialize in keeping your spaces clean, safe, and presentable — with reliable scheduling, trained staff, and professional-grade equipment.
+            Property managers choose E&E for reliable condo cleaning, superintendent coverage with backup included, and straightforward communication.
           </p>
         </div>
         <div className="themed-why-grid">
