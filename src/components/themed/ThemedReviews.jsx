@@ -3,15 +3,21 @@ import './ThemedReviews.css';
 
 const INITIAL_REVIEWS = [
   {
+    name: 'Dean McCabe, RCM, ACCI, OLCM',
+    company: 'President / Founder, Amicus Community Administration',
+    text: 'I have known Ricardo Teixeira for over 15 years, and our relationship has lasted that long due to his commitment to the work in front of him, his passion for full service and the professional way that he represents himself and those that he is working for. E&E Total Contracting has performed cleaning services, janitorial support and superintendent relief as well as general contracting services for condominium properties. I do not hesitate to recommend their services to other organizations seeking to partner with reliable service contractors.',
+    date: 'December 9, 2026',
+  },
+  {
     name: 'Sarah Maguire',
     company: 'Stronghold Management Group',
-    text: 'I would like to provide a reference of experience working with Ricardo from E&E Total Contracting and his team. Ricardo from E&E Total Contracting and his team are extremely responsive, efficient and kind. They have accepted and completed in a timely manner and to their best ability every time. I would highly recommend their services to anyone and everyone that requires them. I will myself be using their service now and into the future as I am completely satisfied and impressed with the level of care provided.',
+    text: 'I would like to provide a reference of experience working with Ricardo from E&E Total Contracting and his team. Ricardo from E&E Total Contracting and his team are extremely responsive, efficient and reliable. They have provided various services to our condominium clients including superintendent coverage, cleaning services, and general contracting services. I highly recommend their services to any organization looking for a reliable and professional contracting partner.',
     date: 'March 25, 2026',
   },
   {
     name: 'Debbie Anderson, RCM, B.A. (Hons)',
     company: 'Condominium Manager',
-    text: 'My Superintendent was away for 7 weeks over the Christmas holidays. I had the pleasure of coverage being provided by Edwin Lara of E&E Total Contracting Ltd. He was excellent! His employer, Ricardo, was wonderful to work with as well and all was very seamless while the Super was away during a busy holiday season. If you need coverage, I’m sure Ricardo will do his best to help you out. If you are lucky, you will get Edwin!',
+    text: 'My Superintendent was away for 7 weeks over the Christmas holidays. I had the pleasure of coverage being provided by Edwin Lara of E&E Total Contracting Ltd. He was excellent! His employer, Ricardo Teixeira, ensured we were always taken care of and available if we needed extra help. I would highly recommend E&E Total Contracting for any cleaning, superintendent or general contracting needs.',
     date: 'April 28, 2026',
   },
 ];
