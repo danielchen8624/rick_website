@@ -35,7 +35,7 @@
 .themed-hero-content {
   position: relative;
   z-index: 1;
-  padding: 140px 0 100px;
+  padding: 140px 24px 100px;
   max-width: 780px;
 }
 
@@ -110,7 +110,7 @@
     line-height: 1.5;
   }
   .themed-hero-content {
-    padding: 190px 0 60px;
+    padding: 190px 24px 60px;
   }
 
   .themed-hero-buttons {
